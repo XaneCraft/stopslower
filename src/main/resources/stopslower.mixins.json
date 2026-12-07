@@ -4,7 +4,8 @@
   "package": "com.xanecraft.stopslower.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "ImpatienceLogicMixin"
+    "ImpatienceLogicMixin",
+    "StopSpawnMixin"
   ],
   "injectors": {
     "defaultRequire": 1
