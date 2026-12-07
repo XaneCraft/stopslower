@@ -1,8 +1,12 @@
 
 modLoader="javafml"
-loaderVersion="[1,)"
+loaderVersion="[4,)"
 
 license="${mod_license}"
+
+[[mixins]]
+config="stopslower.mixins.json"
+requiredMods=["itwasmymistake"]
 
 [[mods]]
 modId="${mod_id}"
@@ -27,4 +31,3 @@ type="required"
 versionRange="${minecraft_version_range}"
 ordering="NONE"
 side="BOTH"
-
